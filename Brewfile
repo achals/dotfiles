@@ -6,6 +6,9 @@ brew 'git-spice'
 brew 'gh'
 brew 'buildkite/buildkite/bk@3'
 
+tap "datadog-labs/pack", trusted: true
+brew 'datadog-labs/pack/pup'
+
 brew 'direnv'
 brew 'stow'
 brew 'ripgrep'

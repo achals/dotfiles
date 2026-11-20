@@ -137,6 +137,7 @@ alias gs="git-spice"
 alias k="kubectl"
 
 export AWS_MFA_OP_ITEM=delphina-aws-totp
+export AWS_USER_NAME=achal
 
 function cs () {
     cd "$@" && ls
