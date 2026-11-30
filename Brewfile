@@ -9,6 +9,9 @@ brew 'buildkite/buildkite/bk@3'
 tap "datadog-labs/pack", trusted: true
 brew 'datadog-labs/pack/pup'
 
+tap "lukehinds/nono", trusted: true
+brew 'nono'
+
 brew 'direnv'
 brew 'stow'
 brew 'ripgrep'
@@ -19,6 +22,8 @@ brew 'docker'
 brew 'colima'
 brew 'emacs'
 brew 'python3'
+brew 'hunk'
+brew 'et'
 
 brew 'pre-commit'
 
