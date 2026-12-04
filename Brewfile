@@ -34,6 +34,7 @@ cask 'slack'
 cask 'intellij-idea'
 
 cask 'ghostty'
+cask 'rex-app'
 cask 'zed'
 cask 'caffeine'
 
