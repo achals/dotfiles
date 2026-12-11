@@ -47,6 +47,8 @@ cask 'discord'
 cask 'whatsapp'
 cask 'visual-studio-code'
 
+cask 'tailscale-app'
+
 # For Githubpages
 brew 'chruby'
 brew 'ruby-install'
